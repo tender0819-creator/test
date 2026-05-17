@@ -1,4 +1,4 @@
 def hello():
-	print("Hello, Seoyun!")
+	print("Hello, Jiyun!")
 
 hello()
